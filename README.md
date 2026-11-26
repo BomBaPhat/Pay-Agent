@@ -37,7 +37,7 @@ npm run circle:setup         # setup Circle entity secret + wallet set (1 lần)
 npm run dev
 ```
 
-## Cấu trúc
+## Cấu trúc lệnh
 
 - `app/` — các trang Next.js App Router (login, dashboard, agent chat,
   policy, transactions) + API route handlers (`agent`, `policy`, `payments`,
